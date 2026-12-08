@@ -14,7 +14,7 @@ I followed [Data with Baraa's tutorial](https://youtu.be/9GVqKuTVANE) to learn t
 
 I used the Medallion approach, which splits the warehouse into three layers:
 
-![Data Architecture](docs/data_architecture.png)
+Data Architecture
 
 - **Bronze:** the raw data, loaded as-is from the CSVs with `BULK INSERT`
 - **Silver:** the cleaned and standardised version of each table
